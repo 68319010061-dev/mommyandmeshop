@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0f5"/>
+      <stop offset="100%" stop-color="#ffe3ec"/>
+    </linearGradient>
+    <linearGradient id="ppsu" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7d08a" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#fbe4b4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#eab664" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf6e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg1)"/>
+  <circle cx="300" cy="210" r="145" fill="#ffffff" opacity="0.65"/>
+  <!-- เงาใต้ขวด -->
+  <ellipse cx="300" cy="355" rx="65" ry="12" fill="#e83e8c" opacity="0.15"/>
+  <!-- จุกนมซิลิโคน -->
+  <path d="M286 72 C286 52, 314 52, 314 72 L322 102 C336 108, 342 120, 342 132 L258 132 C258 120, 264 108, 278 102 Z" fill="#f5e6d3" stroke="#d4bfa8" stroke-width="2"/>
+  <!-- ฝาเกลียวสีชมพู -->
+  <rect x="248" y="130" width="104" height="28" rx="10" fill="#e83e8c"/>
+  <rect x="255" y="135" width="90" height="6" rx="3" fill="#ff85b3" opacity="0.6"/>
+  <!-- ตัวขวด PPSU สีชาทอง -->
+  <rect x="252" y="158" width="96" height="192" rx="22" fill="url(#ppsu)" stroke="#d9a04e" stroke-width="2.5"/>
+  <!-- น้ำนมด้านใน -->
+  <path d="M255 215 Q300 222 345 215 L345 330 Q345 347 328 347 L272 347 Q255 347 255 330 Z" fill="url(#milk)"/>
+  <!-- แสงสะท้อนขวด -->
+  <rect x="263" y="172" width="10" height="155" rx="5" fill="#ffffff" opacity="0.5"/>
+  <!-- สเกลขีดวัดปริมาณออนซ์ -->
+  <g stroke="#c2185b" stroke-width="2" opacity="0.75">
+    <line x1="315" y1="190" x2="333" y2="190"/>
+    <line x1="322" y1="210" x2="333" y2="210"/>
+    <line x1="315" y1="230" x2="333" y2="230"/>
+    <line x1="322" y1="250" x2="333" y2="250"/>
+    <line x1="315" y1="270" x2="333" y2="270"/>
+    <line x1="322" y1="290" x2="333" y2="290"/>
+    <line x1="315" y1="310" x2="333" y2="310"/>
+  </g>
+  <text x="295" y="194" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c2185b">8oz</text>
+  <text x="295" y="234" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c2185b">6oz</text>
+  <text x="295" y="274" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c2185b">4oz</text>
+  <text x="295" y="314" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c2185b">2oz</text>
+  <rect x="205" y="366" width="190" height="24" rx="12" fill="#e83e8c"/>
+  <text x="300" y="382" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">PPSU BPA-FREE 100%</text>
+</svg>

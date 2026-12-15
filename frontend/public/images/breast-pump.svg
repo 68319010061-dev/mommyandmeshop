@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce4ec"/>
+      <stop offset="100%" stop-color="#fff0f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg2)"/>
+  <circle cx="300" cy="200" r="150" fill="#ffffff" opacity="0.7"/>
+  <!-- สายซิลิโคนคู่เชื่อมตัวเครื่อง -->
+  <path d="M245 190 C190 190, 170 150, 170 175" fill="none" stroke="#f48fb1" stroke-width="5" stroke-linecap="round"/>
+  <path d="M355 190 C410 190, 430 150, 430 175" fill="none" stroke="#f48fb1" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- ชุดกรวยปั๊มซ้าย -->
+  <g transform="translate(120, 165)">
+    <polygon points="0,15 35,32 35,58 0,75" fill="#ffffff" stroke="#e83e8c" stroke-width="2.5"/>
+    <rect x="35" y="28" width="32" height="34" rx="8" fill="#f8bbd0" stroke="#e83e8c" stroke-width="2"/>
+    <rect x="27" y="62" width="48" height="95" rx="14" fill="#fffdf9" stroke="#d81b60" stroke-width="2"/>
+    <path d="M29 105 Q51 110 73 105 L73 145 Q73 155 63 155 L39 155 Q29 155 29 145 Z" fill="#fff3e0"/>
+  </g>
+
+  <!-- ชุดกรวยปั๊มขวา -->
+  <g transform="translate(413, 165)">
+    <polygon points="67,15 32,32 32,58 67,75" fill="#ffffff" stroke="#e83e8c" stroke-width="2.5"/>
+    <rect x="0" y="28" width="32" height="34" rx="8" fill="#f8bbd0" stroke="#e83e8c" stroke-width="2"/>
+    <rect x="-8" y="62" width="48" height="95" rx="14" fill="#fffdf9" stroke="#d81b60" stroke-width="2"/>
+    <path d="M-6 105 Q16 110 38 105 L38 145 Q38 155 28 155 L4 155 Q-6 155 -6 145 Z" fill="#fff3e0"/>
+  </g>
+
+  <!-- ตัวมอเตอร์เครื่องปั๊มนมไฟฟ้าตรงกลาง -->
+  <rect x="242" y="120" width="116" height="175" rx="34" fill="#ffffff" stroke="#e83e8c" stroke-width="3.5"/>
+  <rect x="252" y="130" width="96" height="155" rx="26" fill="#fff5f8"/>
+  <!-- หน้าจอ LCD แสดงผลดิจิทัล -->
+  <rect x="264" y="148" width="72" height="46" rx="10" fill="#2d1e2f"/>
+  <text x="300" y="170" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#ff80ab">LV.06</text>
+  <text x="300" y="185" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#f8bbd0">15:00 MIN</text>
+  <!-- ปุ่มกดควบคุม -->
+  <circle cx="300" cy="222" r="14" fill="#e83e8c"/>
+  <path d="M300 214 L300 222" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="274" cy="254" r="10" fill="#f8bbd0"/>
+  <text x="274" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2185b">-</text>
+  <circle cx="326" cy="254" r="10" fill="#f8bbd0"/>
+  <text x="326" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2185b">+</text>
+
+  <rect x="195" y="345" width="210" height="26" rx="13" fill="#e83e8c"/>
+  <text x="300" y="362" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">DUAL ELECTRIC BREAST PUMP</text>
+</svg>

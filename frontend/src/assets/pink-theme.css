@@ -1,0 +1,51 @@
+:root {
+  --pink-primary: #e83e8c;
+  --pink-dark: #c2185b;
+  --pink-soft: #fff0f5;
+  --pink-border: #f8bbd0;
+}
+
+body {
+  background-color: #fff9fb !important;
+  color: #4a4a4a;
+}
+
+.text-pink { color: var(--pink-primary) !important; }
+.bg-pink-soft { background-color: var(--pink-soft) !important; }
+.border-pink { border-color: var(--pink-border) !important; }
+
+.btn-pink {
+  background-color: var(--pink-primary);
+  border-color: var(--pink-primary);
+  color: #fff;
+}
+.btn-pink:hover, .btn-pink:focus {
+  background-color: var(--pink-dark);
+  border-color: var(--pink-dark);
+  color: #fff;
+}
+
+.btn-outline-pink {
+  color: var(--pink-primary);
+  border-color: var(--pink-primary);
+  background-color: #fff;
+}
+.btn-outline-pink:hover, .btn-outline-pink.active {
+  background-color: var(--pink-primary);
+  border-color: var(--pink-primary);
+  color: #fff;
+}
+
+.hero-pink {
+  background: linear-gradient(135deg, #ffe3ec 0%, #fff0f5 50%, #ffffff 100%);
+  border: 1px solid var(--pink-border);
+}
+
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #fce4ec !important;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(232, 62, 140, 0.12) !important;
+}
